@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0f766e&height=190&section=header&text=Mohamed%20El%20Mokhtar%20Ely%20Salem&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mechatronics%20Engineering%20Student%20%C2%B7%20Robotics%20%26%20Embedded%20Systems&descAlignY=58&descSize=15" alt="Mohamed El Mokhtar Ely Salem — Mechatronics Engineering Student · Robotics & Embedded Systems" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=2DD4BF&center=true&vCenter=true&width=600&lines=ROS+2+%C2%B7+Nav2+%C2%B7+SLAM;STM32+%C2%B7+FreeRTOS+%C2%B7+ESP32;From+CAD+to+autonomous+robots"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=2DD4BF&center=true&vCenter=true&width=600&lines=ROS+2+%C2%B7+Nav2+%C2%B7+SLAM;STM32+%C2%B7+FreeRTOS+%C2%B7+ESP32;From+CAD+to+autonomous+robots" alt="ROS 2 · Nav2 · SLAM | STM32 · FreeRTOS · ESP32 | From CAD to autonomous robots" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1300&color=2DD4BF&center=true&vCenter=true&width=600&lines=ROS+2+%C2%B7+Nav2+%C2%B7+SLAM;STM32+%C2%B7+FreeRTOS+%C2%B7+ESP32;From+CAD+to+autonomous+robots" alt="ROS 2 · Nav2 · SLAM | STM32 · FreeRTOS · ESP32 | From CAD to autonomous robots" />
 
 <a href="https://www.linkedin.com/in/mohamed-el-mokhtar-ely-salem-b46686290"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:elysalem.mohamedelmokhtar@eniso.u-sousse.tn"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -24,7 +24,12 @@ Third-year Mechatronics Engineering student at **ENISo** in Sousse, Tunisia; pre
 <img src="./assets/demo.gif" alt="Restaurant robot simulation demo" width="720" />
 -->
 
-**ROS 2 Jazzy** · **Gazebo Harmonic** · **ros2_control** · **slam_toolbox** · **Nav2** · **3D voxel costmaps**
+<img src="https://img.shields.io/badge/ROS_2-Jazzy-0F766E?style=flat-square" alt="ROS 2 Jazzy" />
+<img src="https://img.shields.io/badge/Gazebo-Harmonic-0F766E?style=flat-square" alt="Gazebo Harmonic" />
+<img src="https://img.shields.io/badge/ros2__control-0F766E?style=flat-square" alt="ros2_control" />
+<img src="https://img.shields.io/badge/slam__toolbox-0F766E?style=flat-square" alt="slam_toolbox" />
+<img src="https://img.shields.io/badge/Nav2-0F766E?style=flat-square" alt="Nav2" />
+<img src="https://img.shields.io/badge/3D_voxel_costmaps-334155?style=flat-square" alt="3D voxel costmaps" />
 
 Differential drive with LiDAR and two simulated depth cameras (front and floor-facing). SLAM and Nav2 missions deliver to tables; 3D voxel costmaps detect obstacles outside the LiDAR's view, including overhanging tabletops and low objects.
 
@@ -76,7 +81,6 @@ Differential drive with LiDAR and two simulated depth cameras (front and floor-f
 <img src="https://img.shields.io/badge/Mastercam-334155?style=flat-square" alt="MasterCam" />
 <img src="https://img.shields.io/badge/Proteus-334155?style=flat-square" alt="Proteus" />
 <img src="https://img.shields.io/badge/TIA_Portal-334155?style=flat-square" alt="TIA Portal" />
-<img src="https://img.shields.io/badge/FreeRTOS-0F766E?style=flat-square" alt="FreeRTOS" />
 <img src="https://img.shields.io/badge/STM32_HAL_%C2%B7_CubeMX-03234B?style=flat-square" alt="STM32 HAL and CubeMX" />
 <img src="https://img.shields.io/badge/UART_%C2%B7_I2C_%C2%B7_SPI_%C2%B7_CAN-334155?style=flat-square" alt="UART, I2C, SPI, CAN" />
 <img src="https://img.shields.io/badge/NRF24L01-334155?style=flat-square" alt="NRF24L01" />
@@ -84,7 +88,6 @@ Differential drive with LiDAR and two simulated depth cameras (front and floor-f
 <img src="https://img.shields.io/badge/VBA-867DB1?style=flat-square" alt="VBA" />
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 
 </div>
 
